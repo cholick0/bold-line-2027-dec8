@@ -35,3 +35,11 @@ Revised version, two runs, byte-identical:
 
 1. First version of the prediction entry (candidate 1 as drafted).
 2. Revision: per-API-call mechanism, final line, run notes.
+
+## GitHub publish (continuation, 2026-12-08)
+
+- Repo created: https://github.com/cholick0/bold-line-2027-dec8 (public) after GitHub secondary rate limit cleared (blocked 08:16–08:50 UTC; create succeeded 08:50 UTC on retry with backoff).
+- Pushed local `main`; About set: homepage https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e, topics makefun, ai-agents, bounties, growth, description naming make.fun.
+- Verified `git ls-remote origin refs/heads/main` == local HEAD at publish time: a0fc003d8b8bb63674a474761ce89217404ea94a.
+- README badges already reference cholick0/bold-line-2027-dec8 (no fix needed).
+- BUILD ONLY: no bundle/check/submit performed in this continuation.
