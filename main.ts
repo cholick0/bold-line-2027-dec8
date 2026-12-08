@@ -11,8 +11,11 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
 
+// Revised line: "paying per API call" names the transaction unit that makes
+// sub-$1 stablecoin payments necessary, so the mechanism explains the market
+// it predicts. See drafts.md for the full candidate evaluation.
 const LINE =
-  "By December 2027, AI agents will send over half of all stablecoin payments under $1, paying each other for compute and data with no human approving a single transfer.";
+  "By December 2027, AI agents paying per API call for compute and data will make over half of all sub-$1 stablecoin payments, with no human approving any of them.";
 
 // Gate validation: 1-200 characters, not only white space, exactly one line.
 const charCount = [...LINE].length;
